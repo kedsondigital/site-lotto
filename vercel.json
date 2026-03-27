@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/politica", "destination": "/politica-privacidade", "permanent": true },
+    { "source": "/termos", "destination": "/termos-de-uso", "permanent": true }
+  ]
+}
